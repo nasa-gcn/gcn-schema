@@ -128,7 +128,7 @@
     },
     "s_resolution_min": {
       "type": "number",
-      "description": "Resolution min value on spatial axis (FHWM of PSF) [arcsec]"
+      "description": "Resolution min value on spatial axis (FWHM of PSF) [arcsec]"
     },
     "s_resolution_max": {
       "type": "number",
