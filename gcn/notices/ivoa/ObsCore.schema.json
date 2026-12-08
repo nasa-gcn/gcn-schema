@@ -227,7 +227,7 @@
       "description": "Units used for the observable values"
     },
     "o_calib_status": {
-      "enum": ["absolute", "relative", "normallized", "any"],
+      "enum": ["absolute", "relative", "normalized", "any"],
       "description": "Type of calibration for the observable coordinate"
     },
     "o_stat_error": {
