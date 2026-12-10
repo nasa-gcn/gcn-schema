@@ -16,7 +16,6 @@
   "fluence_error": 9e-7,
   "fluence_spectral_band": [10, 1000],
   "fluence_time_range": [0, 50],
-  "localization_url": "https://gcn.nasa.gov/data/alerts/GRB261210A_localization.fits",
   "detector_status": {
     "CsI1": "triggered",
     "CsI2": "on",
@@ -48,5 +47,6 @@
     "ACD_HI": "on",
     "Co60": "on",
     "SI": "triggered"
-  }
+  },
+  "healpix_file": "https://gcn.nasa.gov/data/alerts/source_healpix.fits"
 }
