@@ -24,6 +24,42 @@
     }
   ],
   "properties": {
+    "detector_status": {
+      "type": "object",
+      "properties": {
+        "CsI1": { "$ref": "../core/DetectorStatus.schema.json" },
+        "CsI2": { "$ref": "../core/DetectorStatus.schema.json" },
+        "CsI3": { "$ref": "../core/DetectorStatus.schema.json" },
+        "CsI4": { "$ref": "../core/DetectorStatus.schema.json" },
+        "CsI": { "$ref": "../core/DetectorStatus.schema.json" },
+        "Tail1": { "$ref": "../core/DetectorStatus.schema.json" },
+        "Tail2": { "$ref": "../core/DetectorStatus.schema.json" },
+        "Tail3": { "$ref": "../core/DetectorStatus.schema.json" },
+        "Tail4": { "$ref": "../core/DetectorStatus.schema.json" },
+        "Tail": { "$ref": "../core/DetectorStatus.schema.json" },
+        "Hodo1X": { "$ref": "../core/DetectorStatus.schema.json" },
+        "Hodo1Y": { "$ref": "../core/DetectorStatus.schema.json" },
+        "Hodo2X": { "$ref": "../core/DetectorStatus.schema.json" },
+        "Hodo2Y": { "$ref": "../core/DetectorStatus.schema.json" },
+        "Hodo3X": { "$ref": "../core/DetectorStatus.schema.json" },
+        "Hodo3Y": { "$ref": "../core/DetectorStatus.schema.json" },
+        "Hodo4X": { "$ref": "../core/DetectorStatus.schema.json" },
+        "Hodo4Y": { "$ref": "../core/DetectorStatus.schema.json" },
+        "Hodo": { "$ref": "../core/DetectorStatus.schema.json" },
+        "ACD1": { "$ref": "../core/DetectorStatus.schema.json" },
+        "ACD2": { "$ref": "../core/DetectorStatus.schema.json" },
+        "ACD3": { "$ref": "../core/DetectorStatus.schema.json" },
+        "ACD4": { "$ref": "../core/DetectorStatus.schema.json" },
+        "ACD5": { "$ref": "../core/DetectorStatus.schema.json" },
+        "ACD6": { "$ref": "../core/DetectorStatus.schema.json" },
+        "ACD7": { "$ref": "../core/DetectorStatus.schema.json" },
+        "ACD8": { "$ref": "../core/DetectorStatus.schema.json" },
+        "ACD_LO": { "$ref": "../core/DetectorStatus.schema.json" },
+        "ACD_HI": { "$ref": "../core/DetectorStatus.schema.json" },
+        "Co60": { "$ref": "../core/DetectorStatus.schema.json" },
+        "SI": { "$ref": "../core/DetectorStatus.schema.json" }
+      }
+    },
     "localization_url": {
       "type": "string",
       "description": "URL of the localization map file (FITS format) for the event"
