@@ -60,7 +60,7 @@
         "SI": { "$ref": "../core/DetectorStatus.schema.json" }
       }
     },
-    "localization_url": {
+    "healpix_url": {
       "type": "string",
       "description": "URL of the localization map file (FITS format) for the event"
     }
