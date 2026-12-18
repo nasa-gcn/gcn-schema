@@ -1,0 +1,52 @@
+{
+  "$schema": "https://gcn.nasa.gov/schema/main/gcn/notices/derived_circular/LightCurve.schema.json",
+  "alert_datetime": "2026-09-03T13:45:00Z",
+  "alert_type": "initial",
+  "event_name": "GRB 260903A",
+  "ref_type": "GRB",
+  "ref_instrument": "Swift-BAT",
+  "measurements": [
+    {
+      "circular_id": 41520,
+      "time": "2026-09-03T13:15:26Z",
+      "observation_livetime": 300,
+      "mission": "LCO",
+      "instrument": "Sinistro",
+      "band": { "filter": "r", "filter_id": "SLOAN/SDSS.r" },
+      "kind": "magnitude",
+      "unit": "AB",
+      "value": 20.92,
+      "value_error": 0.19,
+      "is_detection": true,
+      "calibration_reference": "PS1"
+    },
+    {
+      "circular_id": 41520,
+      "time": "2026-09-03T13:21:10Z",
+      "observation_livetime": 300,
+      "mission": "LCO",
+      "instrument": "Sinistro",
+      "band": { "filter": "i", "filter_id": "SLOAN/SDSS.i" },
+      "kind": "magnitude",
+      "unit": "AB",
+      "value": 20.65,
+      "value_error": 0.16,
+      "is_detection": true,
+      "calibration_reference": "PS1"
+    },
+    {
+      "circular_id": 41520,
+      "time": "2026-09-03T13:26:54Z",
+      "observation_livetime": 300,
+      "mission": "LCO",
+      "instrument": "Sinistro",
+      "band": { "filter": "g", "filter_id": "SLOAN/SDSS.g" },
+      "kind": "magnitude",
+      "unit": "AB",
+      "value": 21.4,
+      "is_detection": false,
+      "limit_sigma": 3,
+      "calibration_reference": "PS1"
+    }
+  ]
+}
