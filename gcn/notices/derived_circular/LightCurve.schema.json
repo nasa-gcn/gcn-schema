@@ -3,8 +3,12 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
   "title": "Light Curve",
-  "description": "Brightness measurements of one source extracted from the text of GCN Circulars, with one row per reported measurement. Each row carries its own epoch, telescope and calibration, since a light curve assembled from Circulars combines many observers. Units follow the core Spectral and Photometry schemas.",
+  "description": "Brightness measurements of one source extracted from the text of GCN Circular(s), with one row per reported measurement. Typically triggered per Circular (a single circular often reports a multi-band or multi-epoch table), and also capable of carrying an aggregated light curve combining measurements across multiple circulars. Each row carries its own epoch, telescope, calibration, and source circular_id. Units follow the core Spectral and Photometry schemas.",
   "allOf": [
+    {
+      "$ref": "../core/Alert.schema.json",
+      "description": "Alert metadata such as notice creation time and alert type (initial, subsequent, update, retraction)"
+    },
     {
       "$ref": "../core/Event.schema.json",
       "description": "Name of the source the measurements belong to"
