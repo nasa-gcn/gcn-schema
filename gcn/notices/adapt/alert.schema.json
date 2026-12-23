@@ -1,5 +1,5 @@
 {
-  "$id": "https://gcn.nasa.gov/schema/v7.4.0/gcn/notices/adapt/alert.schema.json",
+  "$id": "https://gcn.nasa.gov/schema/main/gcn/notices/adapt/alert.schema.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "ADAPT Alert",
   "description": "Gamma-ray burst alert from the Antarctic Demonstrator for the Advanced Particle-astrophysics Telescope.",
