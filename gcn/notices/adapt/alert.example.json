@@ -49,5 +49,6 @@
     "ACD_HI": "on",
     "Co60": "on",
     "SI": "triggered"
-  }
+  },
+  "healpix_file": "adapt_p11-715852394892384_a45-0_0_map.fits"
 }
