@@ -20,14 +20,6 @@
       "type": "string",
       "description": "Pipeline issuing this notice: either exceptional (high-energy) event or multiple coincident events."
     },
-    "p_value": {
-      "type": "number",
-      "description": "Occurence probability of the alert reported."
-    },
-    "src_error_50": {
-      "type": "number",
-      "description": "50% CL uncertainty region described as a circle with a radius [deg]."
-    },
     "event_details": {
       "type": "array",
       "items": { "$ref": "#/$defs/km3event" },
@@ -52,6 +44,10 @@
         { "$ref": "../core/Localization.schema.json" }
       ],
       "properties": {
+        "event_id": {
+          "type": "string",
+          "description": "Unique KM3NeT event identifier."
+        },
         "prob_evt_topology": {
           "enum": ["track", "starting track", "shower"],
           "description": "Best reconstructed topology, possible to acknowledge if track starts inside the detector volume."
@@ -60,9 +56,9 @@
           "type": "number",
           "description": "Value of the cosine of the angle between the event direction and the vertical: 1 correspond to up-going event, -1 is down-going."
         },
-        "energy_measured": {
+        "energy_proxy": {
           "type": "number",
-          "description": "Estimation of the proxy (lepton track or shower) energy at the neutrino interaction vertex position [GeV]."
+          "description": "Estimation of the proxy (lepton track or shower) energy at the neutrino interaction vertex position [TeV]."
         }
       },
       "description": "The properties of the KM3NeT events that contributed to this alert."
