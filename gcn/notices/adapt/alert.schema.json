@@ -14,7 +14,7 @@
       "$ref": "../core/Event.schema.json"
     },
     {
-        "$ref": "../core/GeoLocBase.schema.json"
+      "$ref": "../core/GeoLocBase.schema.json"
     },
     {
       "$ref": "../core/Reporter.schema.json"
@@ -62,6 +62,6 @@
         "Co60": { "$ref": "../core/DetectorStatus.schema.json" },
         "SI": { "$ref": "../core/DetectorStatus.schema.json" }
       }
-    },
+    }
   }
 }

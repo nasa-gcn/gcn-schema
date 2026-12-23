@@ -11,6 +11,8 @@
   "ra": 60,
   "dec": 42,
   "ra_dec_error": 0.02,
+  "latitude": 20.34,
+  "longitude": 245.12,
   "record_number": 1,
   "fluence": 0.0000025,
   "fluence_error": 9e-7,
@@ -47,6 +49,5 @@
     "ACD_HI": "on",
     "Co60": "on",
     "SI": "triggered"
-  },
-  "healpix_file": "https://gcn.nasa.gov/data/alerts/source_healpix.fits"
+  }
 }

@@ -14,5 +14,7 @@
   "fluence_error": 0,
   "fluence_spectral_band": [10, 1000],
   "fluence_time_range": [0, 50],
+  "latitude": 0.0,
+  "longitude": 0.0,
   "healpix_file": "H4sIAAAAAAAAC......."
 }
