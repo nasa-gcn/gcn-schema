@@ -1,5 +1,5 @@
 {
-  "$schema": "https://gcn.nasa.gov/schema/main/gcn/notices/adapt/alert.schema.json",
+  "$schema": "https://gcn.nasa.gov/schema/v7.4.0/gcn/notices/adapt/alert.schema.json",
   "mission": "ADAPT",
   "messenger": "EM",
   "alert_datetime": "2026-12-10T12:10:00Z",
