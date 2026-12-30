@@ -1,0 +1,22 @@
+{
+  "$schema": "https://gcn.nasa.gov/schema/main/gcn/notices/derived_circular/LightCurve.schema.json",
+  "alert_datetime": "2026-09-03T16:00:00Z",
+  "alert_type": "subsequent",
+  "event_name": "GRB 260903A",
+  "ref_type": "GRB",
+  "ref_instrument": "Swift-BAT",
+  "measurements": [
+    {
+      "circular_id": 41524,
+      "time": "2026-09-03T15:30:00Z",
+      "mission": "Swift",
+      "instrument": "XRT",
+      "band": { "spectral_band": [0.3, 10], "spectral_unit": "keV" },
+      "kind": "flux",
+      "unit": "erg/cm2/s",
+      "value": 3.4e-12,
+      "value_error": [-0.6e-12, 0.8e-12],
+      "is_detection": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://gcn.nasa.gov/schema/main/gcn/notices/derived_circular/LightCurve.schema.json",
+  "alert_datetime": "2026-09-04T04:15:00Z",
+  "alert_type": "subsequent",
+  "event_name": "GRB 260903A",
+  "ref_type": "GRB",
+  "ref_instrument": "Swift-BAT",
+  "measurements": [
+    {
+      "circular_id": 41531,
+      "time": "2026-09-04T03:40:00Z",
+      "mission": "VLA",
+      "band": { "spectral_point": 10, "spectral_unit": "GHz" },
+      "kind": "flux_density",
+      "unit": "Jy",
+      "value": 1.2e-4,
+      "value_error": 1.5e-5,
+      "is_detection": true
+    },
+    {
+      "circular_id": 41531,
+      "time": "2026-09-04T03:55:00Z",
+      "mission": "VLA",
+      "band": { "spectral_point": 6, "spectral_unit": "GHz" },
+      "kind": "flux_density",
+      "unit": "Jy",
+      "value": 4.5e-5,
+      "is_detection": false,
+      "limit_sigma": 3
+    }
+  ]
+}
